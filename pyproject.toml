@@ -7,6 +7,7 @@ requires-python = ">=3.12"
 dependencies = [
     "dify_plugin==0.5.0b15",
     "pypdf~=5.3.1",
+    "httpx>=0.28.1,<1",
 ]
 
 [dependency-groups]

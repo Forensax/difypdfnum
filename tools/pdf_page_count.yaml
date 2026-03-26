@@ -21,6 +21,17 @@ parameters:
       zh_Hans: 上传需要统计页数的PDF文件。
     llm_description: The uploaded PDF file to count pages for.
     form: llm
+  - name: files_url
+    type: string
+    required: false
+    label:
+      en_US: Files Base URL
+      zh_Hans: 文件服务基础URL
+    human_description:
+      en_US: Optional. Base URL used to resolve relative uploaded file URLs. You can map a workflow environment variable here, such as {{#env.FILES_URL#}}.
+      zh_Hans: 可选。用于补全相对文件路径的基础URL。可映射工作流环境变量，例如 {{#env.FILES_URL#}}。
+    llm_description: Optional base URL used to resolve relative uploaded file URLs from Dify.
+    form: form
 output_schema:
   type: object
   properties:
