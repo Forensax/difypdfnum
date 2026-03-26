@@ -1,0 +1,17 @@
+identity:
+  author: foren
+  name: pdf_page_counter
+  label:
+    en_US: PDF Page Counter
+    zh_Hans: PDF页数统计
+  description:
+    en_US: Count pages of uploaded PDF files.
+    zh_Hans: 统计上传PDF文件的页数。
+  icon: icon.svg
+  tags:
+    - utilities
+tools:
+  - tools/pdf_page_count.yaml
+extra:
+  python:
+    source: provider/pdf_page_counter.py

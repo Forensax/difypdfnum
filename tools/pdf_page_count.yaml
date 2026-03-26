@@ -1,0 +1,38 @@
+identity:
+  name: pdf_page_count
+  author: foren
+  label:
+    en_US: PDF Page Count
+    zh_Hans: PDF页数统计
+description:
+  human:
+    en_US: Count the number of pages in an uploaded PDF file.
+    zh_Hans: 统计上传PDF文件的页数。
+  llm: Count the number of pages in an uploaded PDF file.
+parameters:
+  - name: file
+    type: file
+    required: true
+    label:
+      en_US: PDF File
+      zh_Hans: PDF文件
+    human_description:
+      en_US: Upload a PDF file for page counting.
+      zh_Hans: 上传需要统计页数的PDF文件。
+    llm_description: The uploaded PDF file to count pages for.
+    form: llm
+output_schema:
+  type: object
+  properties:
+    page_count:
+      type: integer
+      description: Number of pages in the PDF file.
+    file_name:
+      type: string
+      description: Original file name.
+    file_size_bytes:
+      type: integer
+      description: File size in bytes.
+extra:
+  python:
+    source: tools/pdf_page_count.py

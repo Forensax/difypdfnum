@@ -1,0 +1,16 @@
+[project]
+name = "pdf-page-counter"
+version = "0.1.0"
+description = "Dify tool plugin to count PDF pages"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "dify_plugin==0.5.0b15",
+    "pypdf~=5.3.1",
+]
+
+[dependency-groups]
+dev = []
+
+[tool.pyright]
+reportMissingImports = false
